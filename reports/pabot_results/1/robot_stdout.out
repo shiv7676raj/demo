@@ -1,0 +1,24 @@
+==============================================================================
+Test
+==============================================================================
+Test.Functional
+==============================================================================
+Test.Functional.Test Logout Page
+==============================================================================
+TC02 Logout User :: check if the user is able to logout               | FAIL |
+Parent suite setup failed:
+Keyword 'login_page.Log in to application' expected 2 arguments, got 0.
+------------------------------------------------------------------------------
+Test.Functional.Test Logout Page                                      | FAIL |
+Suite setup failed:
+Keyword 'login_page.Log in to application' expected 2 arguments, got 0.
+
+1 test, 0 passed, 1 failed
+==============================================================================
+Test.Functional                                                       | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Test                                                                  | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Output:  C:\Users\HP\PycharmProjects\PythonProject\Gully Labs\reports\pabot_results\1\output.xml

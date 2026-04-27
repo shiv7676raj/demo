@@ -1,0 +1,23 @@
+[INFO]    Initialized logging in reports\pabot_results
+[INFO]    Robot Framework remote server at 127.0.0.1:8270 started.
+[DEBUG]   Storing .pabotsuitenames file
+[DEBUG]   2026-04-11 11:39:21.051149 [PID:5996] [1] [ID:0] EXECUTING Test.Functional.Test Homepage.TC01 Log In User
+[DEBUG]   2026-04-11 11:39:21.051753 [PID:4340] [0] [ID:1] EXECUTING Test.Functional.Test Logout Page.TC02 Logout User
+[INFO]    2026-04-11 11:39:22.879481 [PID:4340] [0] [ID:1] FAILED Test.Functional.Test Logout Page.TC02 Logout User
+[DEBUG]   2026-04-11 11:39:26.092778 [PID:5996] [1] [ID:0] still running Test.Functional.Test Homepage.TC01 Log In User after 5.0s
+[DEBUG]   2026-04-11 11:39:37.201804 [PID:5996] [1] [ID:0] still running Test.Functional.Test Homepage.TC01 Log In User after 15.0s
+[DEBUG]   2026-04-11 11:39:52.781244 [PID:5996] [1] [ID:0] still running Test.Functional.Test Homepage.TC01 Log In User after 30.0s
+[DEBUG]   2026-04-11 11:40:13.787285 [PID:5996] [1] [ID:0] still running Test.Functional.Test Homepage.TC01 Log In User after 50.0s
+[INFO]    2026-04-11 11:40:29.722374 [PID:5996] [1] [ID:0] PASSED Test.Functional.Test Homepage.TC01 Log In User in 68.7 seconds
+[INFO]    2 tests, 1 passed, 1 failed, 0 skipped.
+[INFO]    ===================================================
+[INFO]    Output:  C:\Users\HP\PycharmProjects\PythonProject\Gully Labs\reports\output.xml
+[INFO]    Log:     C:\Users\HP\PycharmProjects\PythonProject\Gully Labs\reports\log.html
+[INFO]    Report:  C:\Users\HP\PycharmProjects\PythonProject\Gully Labs\reports\report.html
+[DEBUG]   Finalizing Pabot execution...
+[DEBUG]   Stopping PabotLib process
+[INFO]    Robot Framework remote server at 127.0.0.1:8270 stopped.
+[DEBUG]   PabotLib process stopped
+[INFO]    Total testing: 1 minute 10.50 seconds
+[INFO]    Elapsed time:  1 minute 10.88 seconds
+[DEBUG]   Logs flushed successfully.

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.13.5 on win32)" generated="2026-04-11T11:39:21.822973" rpa="false" schemaversion="5">
+<suite id="s1" name="Test" source="C:\Users\HP\PycharmProjects\PythonProject\Gully Labs\test">
+<suite id="s1-s1" name="Functional" source="C:\Users\HP\PycharmProjects\PythonProject\Gully Labs\test\functional">
+<suite id="s1-s1-s1" name="Test Logout Page" source="C:\Users\HP\PycharmProjects\PythonProject\Gully Labs\test\functional\test_logout_page.robot">
+<kw name="Log in to application" owner="login_page" type="SETUP">
+<msg time="2026-04-11T11:39:22.529173" level="FAIL">Keyword 'login_page.Log in to application' expected 2 arguments, got 0.</msg>
+<doc>to login the existing user</doc>
+<status status="FAIL" start="2026-04-11T11:39:22.527735" elapsed="0.001532">Keyword 'login_page.Log in to application' expected 2 arguments, got 0.</status>
+</kw>
+<test id="s1-s1-s1-t1" name="TC02 Logout User" line="11">
+<doc>check if the user is able to logout</doc>
+<tag>functional</tag>
+<status status="FAIL" start="2026-04-11T11:39:22.529425" elapsed="0.000553">Parent suite setup failed:
+Keyword 'login_page.Log in to application' expected 2 arguments, got 0.</status>
+</test>
+<status status="FAIL" start="2026-04-11T11:39:21.913843" elapsed="0.616899">Suite setup failed:
+Keyword 'login_page.Log in to application' expected 2 arguments, got 0.</status>
+</suite>
+<status status="FAIL" start="2026-04-11T11:39:21.911645" elapsed="0.619902"/>
+</suite>
+<status status="FAIL" start="2026-04-11T11:39:21.826056" elapsed="0.705949"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="1" skip="0">functional</stat>
+</tag>
+<suite>
+<stat name="Test" id="s1" pass="0" fail="1" skip="0">Test</stat>
+<stat name="Functional" id="s1-s1" pass="0" fail="1" skip="0">Test.Functional</stat>
+<stat name="Test Logout Page" id="s1-s1-s1" pass="0" fail="1" skip="0">Test.Functional.Test Logout Page</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

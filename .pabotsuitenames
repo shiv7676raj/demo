@@ -1,0 +1,6 @@
+datasources:75618bb74cf29364619d4e08864ff25119f285cd
+commandlineoptions:65f95c924ba97541f47949701c4e3c51192a5b43
+suitesfrom:no-suites-from-option
+file:3229f8f401931bb0468d42f0729c683dfc2aa9f8
+--test Test.Functional.Test Homepage.TC01 Log In User
+--test Test.Functional.Test Logout Page.TC02 Logout User
